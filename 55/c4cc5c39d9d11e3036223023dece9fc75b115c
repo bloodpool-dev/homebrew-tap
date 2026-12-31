@@ -1,0 +1,21 @@
+Formula/bloodpool.rb
+  s_3eb9f49a2282e9::t_a5e6040ec08dd2 1-40
+README.md
+  s_3eb9f49a2282e9::t_29296c0b679037 1-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "55c4cc5c39d9d11e3036223023dece9fc75b115c",
+  "prompts": {},
+  "sessions": {
+    "s_3eb9f49a2282e9": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d42cdcd12ffdIwEPN1sJuGHWo0",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "BlueT - Matthew Lien - 練喆明 <BlueT@BlueT.org>"
+    }
+  }
+}
